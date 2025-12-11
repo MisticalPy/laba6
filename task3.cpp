@@ -8,7 +8,7 @@ int main() {
         if (num > 0) {
             if (first) {        // если это первое положительное
                 min = num;
-                first = 0;      // больше не первое
+                first = 0;
             } else if (num < min) {
                 min = num;
             }
