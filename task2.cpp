@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    FILE *f = fopen("numbers.txt", "r");
+    FILE *f = fopen("data.txt", "r");
     int num, sum = 0;
     
     while (fscanf(f, "%d", &num) == 1) {
