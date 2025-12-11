@@ -3,4 +3,4 @@ project(laba6)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(laba6 main.cpp)
+add_executable(laba6 task1.cpp)
